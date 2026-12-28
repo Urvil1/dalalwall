@@ -1,0 +1,5 @@
+# DalalWall ETL pipeline dependencies (Python 3.11+)
+yfinance>=0.2.50
+psycopg[binary]>=3.2.0
+python-dotenv>=1.0.1
+pandas>=2.0.0

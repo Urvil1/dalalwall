@@ -1,0 +1,45 @@
+{
+  "description": "Flagship dual-listed Indian ADRs on NYSE mapped to their NSE underlying shares with exact conversion ratios.",
+  "adrs": [
+    {
+      "adr_ticker": "INFY",
+      "nse_ticker": "INFY.NS",
+      "name": "Infosys",
+      "sector": "Information Technology",
+      "nse_shares_per_adr": 1,
+      "exchange": "NYSE"
+    },
+    {
+      "adr_ticker": "HDB",
+      "nse_ticker": "HDFCBANK.NS",
+      "name": "HDFC Bank",
+      "sector": "Financials",
+      "nse_shares_per_adr": 3,
+      "exchange": "NYSE"
+    },
+    {
+      "adr_ticker": "IBN",
+      "nse_ticker": "ICICIBANK.NS",
+      "name": "ICICI Bank",
+      "sector": "Financials",
+      "nse_shares_per_adr": 2,
+      "exchange": "NYSE"
+    },
+    {
+      "adr_ticker": "WIT",
+      "nse_ticker": "WIPRO.NS",
+      "name": "Wipro",
+      "sector": "Information Technology",
+      "nse_shares_per_adr": 1,
+      "exchange": "NYSE"
+    },
+    {
+      "adr_ticker": "RDY",
+      "nse_ticker": "DRREDDY.NS",
+      "name": "Dr. Reddy's Laboratories",
+      "sector": "Healthcare",
+      "nse_shares_per_adr": 1,
+      "exchange": "NYSE"
+    }
+  ]
+}
