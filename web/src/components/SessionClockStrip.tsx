@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { getSnapshot, formatPct } from "@/lib/data";
 
 function getMarketSession(tz: string, openMin: number, closeMin: number) {
@@ -27,6 +28,7 @@ function getMarketSession(tz: string, openMin: number, closeMin: number) {
 }
 
 export function SessionClockStrip() {
+  const pathname = usePathname();
   const snapshot = getSnapshot();
   const [sessions, setSessions] = useState<{
     in: { isOpen: boolean; timeLabel: string };
@@ -44,6 +46,8 @@ export function SessionClockStrip() {
     const id = window.setInterval(update, 30000);
     return () => window.clearInterval(id);
   }, []);
+
+  if (pathname === "/") return null;
 
   const benchTickers = ["^NSEI", "^BSESN", "^CNXIT", "^GSPC", "^IXIC", "^TNX", "BZ=F"];
   const benches = benchTickers

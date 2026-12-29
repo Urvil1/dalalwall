@@ -8,7 +8,8 @@ import { useCurrencyLens } from "./CurrencyLensContext";
 import { getSnapshot } from "@/lib/data";
 
 const NAV_ITEMS = [
-  { href: "/", label: "Bridge" },
+  { href: "/", label: "Home" },
+  { href: "/bridge", label: "Bridge" },
   { href: "/screener", label: "Screener" },
   { href: "/pairs", label: "Pairs" },
   { href: "/adr", label: "ADRs" },

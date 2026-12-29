@@ -6,7 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const snapshot = getSnapshot();
   const lastModified = new Date(snapshot.meta.synced_at_utc);
 
-  const staticRoutes: MetadataRoute.Sitemap = ["/", "/screener", "/pairs", "/adr", "/compare", "/about"].map(
+  const staticRoutes: MetadataRoute.Sitemap = ["/", "/bridge", "/screener", "/pairs", "/adr", "/compare", "/about"].map(
     (route) => ({
       url: `${baseUrl}${route}`,
       lastModified,
