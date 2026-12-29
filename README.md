@@ -1,5 +1,8 @@
 # DalalWall — The India ↔ US Stock Market Bridge
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-dalalwall.vercel.app-0ea5e9?style=flat-square&logo=vercel)](https://dalalwall.vercel.app)
+[![Daily ETL](https://github.com/Urvil1/dalalwall/actions/workflows/etl_cron.yml/badge.svg)](https://github.com/Urvil1/dalalwall/actions/workflows/etl_cron.yml)
+
 > Track, compare, and screen **NSE** and **US** stocks side by side — normalized to **INR** or **USD** — and see how overnight Wall Street moves ripple into Dalal Street.
 
 *Portfolio & educational project. Uses delayed/end-of-day market data; not investment advice.*

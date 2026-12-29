@@ -35,7 +35,7 @@ BASE_PRICES: Dict[str, float] = {
     "^INDIAVIX": 13.8, "^GSPC": 5980.0, "^IXIC": 19450.0, "^VIX": 15.2,
     "USDINR=X": 84.9, "^TNX": 4.25, "BZ=F": 74.5, "GC=F": 2680.0, "HG=F": 4.18,
     "TCS.NS": 4120.0, "INFY.NS": 1865.0, "HCLTECH.NS": 1790.0, "WIPRO.NS": 298.0,
-    "TECHM.NS": 1680.0, "LTIM.NS": 5940.0, "PERSISTENT.NS": 5720.0,
+    "TECHM.NS": 1680.0, "LTM.NS": 5940.0, "PERSISTENT.NS": 5720.0,
     "ACN": 356.0, "CTSH": 78.4, "IBM": 224.0, "EPAM": 238.0, "MSFT": 438.0,
     "NVDA": 139.0, "ORCL": 182.0, "CRM": 334.0,
     "HDFCBANK.NS": 1765.0, "ICICIBANK.NS": 1310.0, "SBIN.NS": 845.0, "KOTAKBANK.NS": 1810.0,
@@ -46,7 +46,7 @@ BASE_PRICES: Dict[str, float] = {
     "LLY": 815.0, "PFE": 26.4, "JNJ": 154.0, "VTRS": 12.1, "HCA": 328.0,
     "RELIANCE.NS": 1285.0, "ONGC.NS": 258.0, "BPCL.NS": 302.0, "NTPC.NS": 368.0,
     "XOM": 117.0, "CVX": 152.0, "COP": 106.0, "MPC": 149.0, "NEE": 74.5,
-    "TATAMOTORS.NS": 810.0, "MARUTI.NS": 11420.0, "M&M.NS": 2980.0, "TITAN.NS": 3420.0,
+    "TMPV.NS": 420.0, "TMCV.NS": 390.0, "MARUTI.NS": 11420.0, "M&M.NS": 2980.0, "TITAN.NS": 3420.0,
     "TSLA": 392.0, "F": 10.6, "GM": 52.8, "DE": 438.0,
     "HINDUNILVR.NS": 2410.0, "ITC.NS": 476.0, "NESTLEIND.NS": 2255.0,
     "PG": 172.0, "KO": 63.4, "PM": 126.0, "NSRGY": 89.5,
@@ -96,7 +96,7 @@ def main() -> None:
     # Inject a few dramatic recent divergences for the UI hero cards
     recent_boost: Dict[str, float] = {
         "ACN": 0.008, "CTSH": 0.006, "EPAM": 0.009, "LLY": 0.007,
-        "AA": 0.008, "TSLA": -0.007, "TATAMOTORS.NS": 0.004,
+        "AA": 0.008, "TSLA": -0.007, "TMPV.NS": 0.004,
         "INFY.NS": -0.002, "HINDALCO.NS": -0.003, "SUNPHARMA.NS": -0.001,
     }
 
